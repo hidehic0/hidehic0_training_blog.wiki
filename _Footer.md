@@ -1,6 +1,6 @@
 # Rustで使っている自作ライブラリ
 
-最小値
+## Vecの中から最小値を求める関数
 ```rust
 fn min(vecter: Vec<i32>) -> i32 {
     // O(N)
